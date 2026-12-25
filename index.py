@@ -1,4 +1,5 @@
 import sys
+
 print(f"Python {sys.version}")
 
 import numpy as np
